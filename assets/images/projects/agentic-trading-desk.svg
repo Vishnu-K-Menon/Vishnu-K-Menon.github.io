@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360" role="img" aria-label="Agentic Trading Desk schematic: four AI traders research through MCP servers, propose trades to a risk desk with hard limits, and are ranked against the S&amp;P 500">
+<defs>
+<pattern id="g1" width="16" height="16" patternUnits="userSpaceOnUse"><path d="M16 0H0V16" fill="none" stroke="#EAF3FB" stroke-opacity="0.05"/></pattern>
+<pattern id="g2" width="80" height="80" patternUnits="userSpaceOnUse"><path d="M80 0H0V80" fill="none" stroke="#EAF3FB" stroke-opacity="0.1"/></pattern>
+<marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1.5L9 5L0 8.5z" fill="#EAF3FB"/></marker>
+</defs>
+<rect width="640" height="360" fill="#0A2F52"/><rect width="640" height="360" fill="url(#g1)"/><rect width="640" height="360" fill="url(#g2)"/>
+<g font-family="'IBM Plex Mono', Consolas, 'Courier New', monospace" fill="#EAF3FB">
+<text x="24" y="30" font-size="9" letter-spacing="2" fill="#A9C7E0">PN-06 · AGENTIC TRADING DESK · MCP</text>
+<path d="M24 40H616" stroke="#EAF3FB" stroke-opacity="0.38"/>
+<!-- MCP servers -->
+<text x="24" y="66" font-size="8" letter-spacing="1.5" fill="#A9C7E0">01 MCP SERVERS · 9</text>
+<rect x="24" y="76" width="140" height="200" fill="none" stroke="#EAF3FB" stroke-opacity="0.82"/>
+<g font-size="7.5">
+<text x="36" y="96">market data</text>
+<text x="36" y="112">fundamentals · SEC</text>
+<text x="36" y="128">accounts</text>
+<text x="36" y="144">web search · fetch</text>
+<text x="36" y="160">browser</text>
+<text x="36" y="176">push</text>
+<rect x="36" y="190" width="116" height="34" fill="#9FDBFF" fill-opacity="0.08" stroke="#9FDBFF" stroke-opacity="0.7"/>
+<text x="44" y="204" fill="#9FDBFF">RESEARCH LIBRARY</text><text x="44" y="216" font-size="6.5" fill="#A9C7E0">Qdrant · FastEmbed</text>
+<rect x="36" y="230" width="116" height="34" fill="#EAF3FB" fill-opacity="0.05" stroke="#EAF3FB" stroke-opacity="0.45"/>
+<text x="44" y="244">KNOWLEDGE GRAPH</text><text x="44" y="256" font-size="6.5" fill="#A9C7E0">one per trader</text>
+</g>
+<path d="M168 176H196" stroke="#EAF3FB" stroke-width="1.2" marker-end="url(#ar)" marker-start="url(#ar)"/>
+<!-- traders -->
+<text x="202" y="66" font-size="8" letter-spacing="1.5" fill="#A9C7E0">02 FOUR TRADERS · $10K EACH</text>
+<rect x="202" y="76" width="150" height="200" fill="none" stroke="#EAF3FB" stroke-opacity="0.82"/>
+<g font-size="7.5">
+<rect x="214" y="90" width="126" height="36" fill="#EAF3FB" fill-opacity="0.05" stroke="#EAF3FB" stroke-opacity="0.45"/><text x="222" y="104">VALUE</text><text x="222" y="117" font-size="6.5" fill="#A9C7E0">long term</text>
+<rect x="214" y="132" width="126" height="36" fill="#EAF3FB" fill-opacity="0.05" stroke="#EAF3FB" stroke-opacity="0.45"/><text x="222" y="146">MACRO</text><text x="222" y="159" font-size="6.5" fill="#A9C7E0">contrarian</text>
+<rect x="214" y="174" width="126" height="36" fill="#EAF3FB" fill-opacity="0.05" stroke="#EAF3FB" stroke-opacity="0.45"/><text x="222" y="188">RISK PARITY</text><text x="222" y="201" font-size="6.5" fill="#A9C7E0">across asset classes</text>
+<rect x="214" y="216" width="126" height="36" fill="#EAF3FB" fill-opacity="0.05" stroke="#EAF3FB" stroke-opacity="0.45"/><text x="222" y="230">INNOVATION</text><text x="222" y="243" font-size="6.5" fill="#A9C7E0">crypto ETFs</text>
+<text x="214" y="268" font-size="6.5" fill="#A9C7E0">each on a different LLM</text>
+</g>
+<path d="M356 176H384" stroke="#EAF3FB" stroke-width="1.2" marker-end="url(#ar)"/>
+<!-- risk desk -->
+<text x="390" y="66" font-size="8" letter-spacing="1.5" fill="#A9C7E0">03 RISK DESK</text>
+<rect x="390" y="76" width="110" height="200" fill="none" stroke="#EAF3FB" stroke-opacity="0.82"/>
+<g font-size="7.5">
+<text x="400" y="94" font-size="6.5" fill="#A9C7E0">HARD LIMITS · IN CODE</text>
+<rect x="400" y="102" width="90" height="26" fill="none" stroke="#9FDBFF" stroke-opacity="0.9" stroke-dasharray="4 3"/>
+<text x="408" y="119" fill="#9FDBFF">≤ 25% / position</text>
+<rect x="400" y="134" width="90" height="26" fill="none" stroke="#9FDBFF" stroke-opacity="0.9" stroke-dasharray="4 3"/>
+<text x="408" y="151" fill="#9FDBFF">≥ 2% cash</text>
+<circle cx="445" cy="200" r="24" fill="none" stroke="#EAF3FB" stroke-opacity="0.82"/>
+<text x="445" y="198" font-size="7" text-anchor="middle">RISK</text><text x="445" y="208" font-size="6.5" text-anchor="middle" fill="#A9C7E0">agent</text>
+<text x="400" y="244" font-size="6.5" fill="#A9C7E0">approve · resize</text>
+<text x="400" y="256" font-size="6.5" fill="#A9C7E0">· reject</text>
+</g>
+<path d="M504 176H526" stroke="#EAF3FB" stroke-width="1.2" marker-end="url(#ar)"/>
+<!-- standings -->
+<text x="530" y="66" font-size="8" letter-spacing="1.5" fill="#A9C7E0">04 FLOOR</text>
+<rect x="530" y="76" width="86" height="200" fill="none" stroke="#EAF3FB" stroke-opacity="0.82"/>
+<path d="M540 230L556 214L570 220L584 190L606 170" fill="none" stroke="#9FDBFF" stroke-width="1.4"/>
+<path d="M540 226L560 222L580 212L606 200" fill="none" stroke="#EAF3FB" stroke-opacity="0.6" stroke-dasharray="3 3"/>
+<g font-size="6.5">
+<text x="540" y="96" fill="#A9C7E0">GROWTH OF $100</text>
+<text x="540" y="112" fill="#9FDBFF">— traders</text>
+<text x="540" y="124" fill="#A9C7E0">-- S&amp;P 500</text>
+<text x="540" y="252" fill="#A9C7E0">every trade +</text>
+<text x="540" y="264" fill="#A9C7E0">its rationale</text>
+</g>
+<!-- rule -->
+<text x="24" y="304" font-size="8" letter-spacing="1.5" fill="#A9C7E0">RULE · THE BENCHMARK IS ONE MORE COMPETITOR · PAPER MONEY ONLY</text>
+<path d="M24 324H616" stroke="#EAF3FB" stroke-opacity="0.38"/>
+<text x="24" y="342" font-size="8" letter-spacing="2" fill="#A9C7E0">OPENAI AGENTS SDK · MCP · QDRANT · FASTAPI · VITE</text>
+<text x="616" y="342" font-size="8" letter-spacing="2" text-anchor="end" fill="#A9C7E0">SCALE 1:1</text>
+</g>
+</svg>

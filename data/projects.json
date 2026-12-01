@@ -115,6 +115,128 @@
           "url": "https://github.com/Vishnu-K-Menon/AI-Career-Digital-Twin"
         }
       ]
+    },
+    {
+      "part": "PN-05",
+      "name": "Agentic Dev Crew",
+      "category": "Multi-Agent System",
+      "image": "assets/images/projects/agentic-dev-crew.svg",
+      "description": "A crew of AI agents that turns a plain-language software brief into a working project. A lead agent asks clarifying questions and writes a plan for approval; backend, frontend and data engineer agents build it; the system runs the tests and security scans itself, sends real failures back for repair, and a reviewer checks the result before delivery.",
+      "highlights": [
+        "Checks are run by code, not claimed by an agent: uv sync, ruff, pytest, pip-audit and bandit in an isolated E2B sandbox (Docker locally), with up to three repair rounds fed by the real failing output",
+        "Engineer agents look up current library APIs through read-only Context7 and DeepWiki MCP servers instead of writing them from memory",
+        "Per-job budget and time caps, a Stop button, follow-up jobs on delivered projects, and a report showing real exit codes and spend; custom Gradio components render the run timeline, checks and files"
+      ],
+      "technologies": [
+        "Python",
+        "CrewAI",
+        "MCP",
+        "E2B",
+        "Docker",
+        "pytest",
+        "Gradio"
+      ],
+      "links": [
+        {
+          "label": "Live Demo",
+          "url": "https://vkm47-agentic-dev-crew.hf.space"
+        },
+        {
+          "label": "Source",
+          "url": "https://github.com/Vishnu-K-Menon/agentic-dev-crew"
+        }
+      ]
+    },
+    {
+      "part": "PN-06",
+      "name": "Agentic Trading Desk",
+      "category": "Multi-Agent System",
+      "image": "assets/images/projects/agentic-trading-desk.svg",
+      "description": "Four autonomous AI traders, each with its own investing style and language model, manage $10,000 of paper money each. Every hour the US market is open they research, propose trades to a risk desk and trade, and a dashboard ranks them against the S&P 500 with the reasoning behind every trade.",
+      "highlights": [
+        "Nine MCP servers over stdio (six built for the project): market data with technical indicators, company fundamentals and SEC filings, accounts, a real browser, push notifications and a shared research library",
+        "Risk desk with hard limits enforced in code (no position above 25%, at least 2% cash) and a risk-manager agent that approves, resizes or rejects each trade",
+        "Shared vector memory in Qdrant with FastEmbed plus a private knowledge graph per trader; traders can rewrite their own strategy after reviewing results"
+      ],
+      "technologies": [
+        "Python",
+        "OpenAI Agents SDK",
+        "MCP",
+        "Qdrant",
+        "FastAPI",
+        "TypeScript",
+        "Playwright"
+      ],
+      "links": [
+        {
+          "label": "Live Demo",
+          "url": "https://vkm47-agentic-trading-desk.hf.space"
+        },
+        {
+          "label": "Source",
+          "url": "https://github.com/Vishnu-K-Menon/agentic-trading-desk"
+        }
+      ]
+    },
+    {
+      "part": "PN-07",
+      "name": "Deep Research Agent",
+      "category": "AI Agent",
+      "image": "assets/images/projects/deep-research-agent.svg",
+      "description": "Type a research question and four agents take it from there: a planner chooses the web searches, a search agent runs them in parallel and summarises each, a writer turns the summaries into a long markdown report, and an email agent delivers it as an HTML email or a push notification.",
+      "highlights": [
+        "Orchestration in code rather than by a model: each stage is its own run, and an async generator streams a status line per stage to the page",
+        "Structured outputs for the search plan and the report, with the search reason generated before the query so the term follows from the reasoning",
+        "Forced tool use so search and email agents can't answer from memory; every run recorded as one OpenAI trace"
+      ],
+      "technologies": [
+        "Python",
+        "OpenAI Agents SDK",
+        "Pydantic",
+        "asyncio",
+        "Gradio",
+        "Hugging Face Spaces"
+      ],
+      "links": [
+        {
+          "label": "Live Demo",
+          "url": "https://huggingface.co/spaces/VKM47/deep_research"
+        },
+        {
+          "label": "Source",
+          "url": "https://github.com/Vishnu-K-Menon/AI-Deep-Research-Agent"
+        }
+      ]
+    },
+    {
+      "part": "PN-08",
+      "name": "Sidekick Plus",
+      "category": "AI Agent",
+      "image": "assets/images/projects/sidekick-plus.svg",
+      "description": "A personal co-worker agent with a terminal-style interface. You give it a task and the criteria you will judge it by; a LangGraph worker plans and uses its tools, and an evaluator from a different model family scores the answer and either accepts it, sends it back with feedback, or asks you.",
+      "highlights": [
+        "Worker-evaluator loop in LangGraph: rejected answers return with the evaluator's feedback for up to three attempts",
+        "Claude-Code-style approvals: file writes, email, Python execution and browser actions pause for yes, always, or no with a note",
+        "Saved threads with a SQLite checkpointer, MCP servers, agent skills, and middleware for PII redaction, call limits and model fallback"
+      ],
+      "technologies": [
+        "Python",
+        "LangGraph",
+        "LangChain",
+        "MCP",
+        "SQLite",
+        "Gradio"
+      ],
+      "links": [
+        {
+          "label": "Live Demo",
+          "url": "https://vkm47-sidekick-plus.hf.space"
+        },
+        {
+          "label": "Source",
+          "url": "https://github.com/Vishnu-K-Menon/Sidekick-Plus"
+        }
+      ]
     }
   ]
 }

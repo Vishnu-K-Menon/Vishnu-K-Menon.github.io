@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360" role="img" aria-label="Sidekick Plus schematic: a LangGraph worker agent uses tools behind approvals, an evaluator from a different model family scores the answer, and rejected answers go back with feedback">
+<defs>
+<pattern id="g1" width="16" height="16" patternUnits="userSpaceOnUse"><path d="M16 0H0V16" fill="none" stroke="#EAF3FB" stroke-opacity="0.05"/></pattern>
+<pattern id="g2" width="80" height="80" patternUnits="userSpaceOnUse"><path d="M80 0H0V80" fill="none" stroke="#EAF3FB" stroke-opacity="0.1"/></pattern>
+<marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1.5L9 5L0 8.5z" fill="#EAF3FB"/></marker>
+</defs>
+<rect width="640" height="360" fill="#0A2F52"/><rect width="640" height="360" fill="url(#g1)"/><rect width="640" height="360" fill="url(#g2)"/>
+<g font-family="'IBM Plex Mono', Consolas, 'Courier New', monospace" fill="#EAF3FB">
+<text x="24" y="30" font-size="9" letter-spacing="2" fill="#A9C7E0">PN-08 · SIDEKICK PLUS · CO-WORKER AGENT</text>
+<path d="M24 40H616" stroke="#EAF3FB" stroke-opacity="0.38"/>
+<!-- terminal -->
+<text x="24" y="66" font-size="8" letter-spacing="1.5" fill="#A9C7E0">01 TASK + CRITERIA</text>
+<rect x="24" y="76" width="150" height="200" fill="#071F38" stroke="#EAF3FB" stroke-opacity="0.82"/>
+<g font-size="7.5">
+<text x="34" y="94" fill="#9FDBFF">$ task</text>
+<text x="34" y="106">brief on EV battery</text><text x="34" y="118">recycling</text>
+<text x="34" y="136" fill="#9FDBFF">$ criteria</text>
+<text x="34" y="148">5 sources, 1 page</text>
+<path d="M34 160H164" stroke="#EAF3FB" stroke-opacity="0.3"/>
+<text x="34" y="174" fill="#A9C7E0">▸ plan: 4 todos</text>
+<text x="34" y="188" fill="#A9C7E0">▸ search ×3</text>
+<text x="34" y="202" fill="#A9C7E0">▸ write_file?</text>
+<rect x="34" y="210" width="130" height="40" fill="none" stroke="#9FDBFF" stroke-opacity="0.9" stroke-dasharray="4 3"/>
+<text x="42" y="224" fill="#9FDBFF">APPROVE?</text><text x="42" y="238" font-size="6.5">[1] yes [2] always [n] no</text>
+<text x="34" y="266" font-size="6.5" fill="#A9C7E0">saved threads · SQLite</text>
+</g>
+<path d="M178 176H206" stroke="#EAF3FB" stroke-width="1.2" marker-end="url(#ar)"/>
+<!-- graph -->
+<text x="212" y="66" font-size="8" letter-spacing="1.5" fill="#A9C7E0">02 LANGGRAPH LOOP</text>
+<rect x="212" y="76" width="260" height="200" fill="none" stroke="#EAF3FB" stroke-opacity="0.82"/>
+<g font-size="8">
+<rect x="228" y="100" width="96" height="44" fill="#EAF3FB" fill-opacity="0.05" stroke="#EAF3FB" stroke-opacity="0.6"/>
+<text x="238" y="117">WORKER</text><text x="238" y="131" font-size="6.5" fill="#A9C7E0">Claude · tools</text>
+<path d="M326 122H356" stroke="#EAF3FB" stroke-opacity="0.82" marker-end="url(#ar)"/>
+<rect x="360" y="100" width="98" height="44" fill="#9FDBFF" fill-opacity="0.1" stroke="#9FDBFF" stroke-opacity="0.9"/>
+<text x="370" y="117" fill="#9FDBFF">EVALUATOR</text><text x="370" y="131" font-size="6.5" fill="#A9C7E0">GPT · score 1–10</text>
+<path d="M409 146V176" stroke="#EAF3FB" stroke-opacity="0.82" marker-end="url(#ar)"/>
+<path d="M409 182l18 14-18 14-18-14z" fill="none" stroke="#EAF3FB" stroke-opacity="0.82"/>
+<text x="409" y="199" font-size="6.5" text-anchor="middle">route</text>
+<path d="M389 196H330" stroke="#9FDBFF" stroke-opacity="0.9" marker-end="url(#ar)"/>
+<text x="338" y="190" font-size="6.5" fill="#9FDBFF">retry</text>
+<rect x="228" y="178" width="96" height="36" fill="none" stroke="#EAF3FB" stroke-opacity="0.6" stroke-dasharray="4 3"/>
+<text x="238" y="193" font-size="7.5">FEEDBACK</text><text x="238" y="205" font-size="6.5" fill="#A9C7E0">what's missing</text>
+<path d="M276 178V148" stroke="#EAF3FB" stroke-opacity="0.82" marker-end="url(#ar)"/>
+<path d="M409 212V246" stroke="#EAF3FB" stroke-opacity="0.82" marker-end="url(#ar)"/>
+<text x="340" y="262" font-size="6.5" fill="#A9C7E0">accept · ask you · out of tries</text>
+<text x="228" y="92" font-size="6.5" fill="#A9C7E0">two model families</text>
+</g>
+<path d="M476 176H504" stroke="#EAF3FB" stroke-width="1.2" marker-end="url(#ar)"/>
+<!-- tools -->
+<text x="508" y="66" font-size="8" letter-spacing="1.5" fill="#A9C7E0">03 TOOLS</text>
+<rect x="508" y="76" width="108" height="200" fill="none" stroke="#EAF3FB" stroke-opacity="0.82"/>
+<g font-size="7.5">
+<text x="518" y="96">web search</text>
+<text x="518" y="112">browser</text>
+<text x="518" y="128">run_python</text>
+<text x="518" y="144">files</text>
+<text x="518" y="160">email · push</text>
+<text x="518" y="176">MCP servers</text>
+<text x="518" y="192">agent skills</text>
+<path d="M518 206H606" stroke="#EAF3FB" stroke-opacity="0.3"/>
+<text x="518" y="222" font-size="6.5" fill="#A9C7E0">PII redaction</text>
+<text x="518" y="234" font-size="6.5" fill="#A9C7E0">call limits</text>
+<text x="518" y="246" font-size="6.5" fill="#A9C7E0">model fallback</text>
+</g>
+<!-- rule -->
+<text x="24" y="304" font-size="8" letter-spacing="1.5" fill="#A9C7E0">RULE · ANYTHING THAT CHANGES THE WORLD WAITS FOR A YES</text>
+<path d="M24 324H616" stroke="#EAF3FB" stroke-opacity="0.38"/>
+<text x="24" y="342" font-size="8" letter-spacing="2" fill="#A9C7E0">LANGGRAPH · LANGCHAIN · MCP · GRADIO</text>
+<text x="616" y="342" font-size="8" letter-spacing="2" text-anchor="end" fill="#A9C7E0">SCALE 1:1</text>
+</g>
+</svg>

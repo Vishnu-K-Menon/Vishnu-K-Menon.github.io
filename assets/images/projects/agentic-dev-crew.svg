@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360" role="img" aria-label="Agentic Dev Crew schematic: a brief becomes an approved plan, a crew of engineer agents builds it, sandboxed checks send failures back for repair, and a reviewer signs off before delivery">
+<defs>
+<pattern id="g1" width="16" height="16" patternUnits="userSpaceOnUse"><path d="M16 0H0V16" fill="none" stroke="#EAF3FB" stroke-opacity="0.05"/></pattern>
+<pattern id="g2" width="80" height="80" patternUnits="userSpaceOnUse"><path d="M80 0H0V80" fill="none" stroke="#EAF3FB" stroke-opacity="0.1"/></pattern>
+<marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1.5L9 5L0 8.5z" fill="#EAF3FB"/></marker>
+</defs>
+<rect width="640" height="360" fill="#0A2F52"/><rect width="640" height="360" fill="url(#g1)"/><rect width="640" height="360" fill="url(#g2)"/>
+<g font-family="'IBM Plex Mono', Consolas, 'Courier New', monospace" fill="#EAF3FB">
+<text x="24" y="30" font-size="9" letter-spacing="2" fill="#A9C7E0">PN-05 · AGENTIC DEV CREW · MULTI-AGENT</text>
+<path d="M24 40H616" stroke="#EAF3FB" stroke-opacity="0.38"/>
+<!-- brief + plan -->
+<text x="24" y="66" font-size="8" letter-spacing="1.5" fill="#A9C7E0">01 BRIEF → PLAN</text>
+<rect x="24" y="76" width="140" height="200" fill="none" stroke="#EAF3FB" stroke-opacity="0.82"/>
+<g font-size="8">
+<rect x="36" y="90" width="116" height="40" fill="#9FDBFF" fill-opacity="0.08" stroke="#9FDBFF" stroke-opacity="0.7"/>
+<text x="44" y="104">"A REST API for</text><text x="44" y="116">my task list"</text>
+<path d="M94 130V146" stroke="#EAF3FB" stroke-opacity="0.82" marker-end="url(#ar)"/>
+<rect x="36" y="152" width="116" height="30" fill="#EAF3FB" fill-opacity="0.05" stroke="#EAF3FB" stroke-opacity="0.45"/>
+<text x="44" y="166">LEAD</text><text x="44" y="176" font-size="6.5" fill="#A9C7E0">questions · file tree</text>
+<path d="M94 182V198" stroke="#EAF3FB" stroke-opacity="0.82" marker-end="url(#ar)"/>
+<rect x="36" y="204" width="116" height="30" fill="none" stroke="#9FDBFF" stroke-opacity="0.9" stroke-dasharray="4 3"/>
+<text x="44" y="218" fill="#9FDBFF">YOU APPROVE</text><text x="44" y="228" font-size="6.5" fill="#A9C7E0">nothing built before</text>
+<text x="36" y="258" font-size="7" fill="#A9C7E0">CrewAI Flow</text>
+</g>
+<path d="M168 176H196" stroke="#EAF3FB" stroke-width="1.2" marker-end="url(#ar)"/>
+<!-- crew -->
+<text x="202" y="66" font-size="8" letter-spacing="1.5" fill="#A9C7E0">02 BUILD</text>
+<rect x="202" y="76" width="136" height="200" fill="none" stroke="#EAF3FB" stroke-opacity="0.82"/>
+<g font-size="7.5">
+<rect x="214" y="90" width="112" height="24" fill="#EAF3FB" fill-opacity="0.05" stroke="#EAF3FB" stroke-opacity="0.45"/><text x="222" y="106">BACKEND ENG</text>
+<rect x="214" y="120" width="112" height="24" fill="#EAF3FB" fill-opacity="0.05" stroke="#EAF3FB" stroke-opacity="0.45"/><text x="222" y="136">FRONTEND ENG</text>
+<rect x="214" y="150" width="112" height="24" fill="#EAF3FB" fill-opacity="0.05" stroke="#EAF3FB" stroke-opacity="0.45"/><text x="222" y="166">DATA ENG</text>
+<rect x="214" y="180" width="112" height="24" fill="#EAF3FB" fill-opacity="0.05" stroke="#EAF3FB" stroke-opacity="0.45"/><text x="222" y="196">TECH WRITER</text>
+<rect x="214" y="216" width="112" height="44" fill="none" stroke="#9FDBFF" stroke-opacity="0.7"/>
+<text x="222" y="230" fill="#9FDBFF">MCP DOCS</text><text x="222" y="242" font-size="6.5" fill="#A9C7E0">Context7 · DeepWiki</text><text x="222" y="252" font-size="6.5" fill="#A9C7E0">current APIs, not memory</text>
+</g>
+<path d="M342 176H370" stroke="#EAF3FB" stroke-width="1.2" marker-end="url(#ar)"/>
+<!-- verify loop -->
+<text x="376" y="66" font-size="8" letter-spacing="1.5" fill="#A9C7E0">03 VERIFY · REPAIR</text>
+<rect x="376" y="76" width="130" height="200" fill="none" stroke="#EAF3FB" stroke-opacity="0.82"/>
+<g font-size="7.5">
+<text x="388" y="94" font-size="6.5" fill="#A9C7E0">SANDBOX · E2B / DOCKER</text>
+<text x="388" y="112">✓ uv sync</text>
+<text x="388" y="126">✓ import</text>
+<text x="388" y="140">✓ ruff</text>
+<text x="388" y="154" fill="#9FDBFF">✗ pytest  exit 1</text>
+<text x="388" y="168">✓ pip-audit</text>
+<text x="388" y="182">✓ bandit</text>
+<path d="M480 150a26 26 0 0 1 0 40" fill="none" stroke="#9FDBFF" stroke-opacity="0.9" marker-end="url(#ar)"/>
+<text x="388" y="206" font-size="6.5" fill="#A9C7E0">real output → engineer</text>
+<text x="388" y="218" font-size="6.5" fill="#A9C7E0">up to 3 repairs</text>
+<rect x="388" y="230" width="106" height="30" fill="#EAF3FB" fill-opacity="0.05" stroke="#EAF3FB" stroke-opacity="0.45"/>
+<text x="396" y="244">REVIEWER</text><text x="396" y="254" font-size="6.5" fill="#A9C7E0">blocking → 1 repair</text>
+</g>
+<path d="M510 176H538" stroke="#EAF3FB" stroke-width="1.2" marker-end="url(#ar)"/>
+<!-- deliver -->
+<text x="544" y="66" font-size="8" letter-spacing="1.5" fill="#A9C7E0">04 SHIP</text>
+<rect x="544" y="76" width="72" height="200" fill="none" stroke="#EAF3FB" stroke-opacity="0.82"/>
+<g font-size="7">
+<rect x="554" y="96" width="52" height="40" fill="#9FDBFF" fill-opacity="0.12" stroke="#9FDBFF" stroke-opacity="0.8"/>
+<text x="560" y="114" fill="#9FDBFF">.zip</text><text x="560" y="126">project</text>
+<rect x="554" y="146" width="52" height="40" fill="#EAF3FB" fill-opacity="0.05" stroke="#EAF3FB" stroke-opacity="0.5"/>
+<text x="560" y="164">report</text><text x="560" y="176" font-size="6" fill="#A9C7E0">exit codes</text>
+<text x="554" y="214" font-size="6.5" fill="#A9C7E0">budget cap</text>
+<text x="554" y="226" font-size="6.5" fill="#A9C7E0">time cap</text>
+<text x="554" y="238" font-size="6.5" fill="#A9C7E0">stop button</text>
+</g>
+<!-- rule -->
+<text x="24" y="304" font-size="8" letter-spacing="1.5" fill="#A9C7E0">RULE · CHECKS ARE RUN BY CODE, NOT CLAIMED BY AN AGENT</text>
+<path d="M24 324H616" stroke="#EAF3FB" stroke-opacity="0.38"/>
+<text x="24" y="342" font-size="8" letter-spacing="2" fill="#A9C7E0">CREWAI · MCP · E2B · GRADIO</text>
+<text x="616" y="342" font-size="8" letter-spacing="2" text-anchor="end" fill="#A9C7E0">SCALE 1:1</text>
+</g>
+</svg>

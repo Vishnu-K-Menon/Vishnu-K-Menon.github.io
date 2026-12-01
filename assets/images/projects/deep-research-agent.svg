@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360" role="img" aria-label="Deep Research Agent schematic: a planner agent picks web searches, five search agents run in parallel, a writer agent produces a long report, and an email agent delivers it">
+<defs>
+<pattern id="g1" width="16" height="16" patternUnits="userSpaceOnUse"><path d="M16 0H0V16" fill="none" stroke="#EAF3FB" stroke-opacity="0.05"/></pattern>
+<pattern id="g2" width="80" height="80" patternUnits="userSpaceOnUse"><path d="M80 0H0V80" fill="none" stroke="#EAF3FB" stroke-opacity="0.1"/></pattern>
+<marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1.5L9 5L0 8.5z" fill="#EAF3FB"/></marker>
+</defs>
+<rect width="640" height="360" fill="#0A2F52"/><rect width="640" height="360" fill="url(#g1)"/><rect width="640" height="360" fill="url(#g2)"/>
+<g font-family="'IBM Plex Mono', Consolas, 'Courier New', monospace" fill="#EAF3FB">
+<text x="24" y="30" font-size="9" letter-spacing="2" fill="#A9C7E0">PN-07 · DEEP RESEARCH AGENT · PIPELINE</text>
+<path d="M24 40H616" stroke="#EAF3FB" stroke-opacity="0.38"/>
+<!-- query + planner -->
+<text x="24" y="66" font-size="8" letter-spacing="1.5" fill="#A9C7E0">01 PLAN</text>
+<rect x="24" y="76" width="140" height="200" fill="none" stroke="#EAF3FB" stroke-opacity="0.82"/>
+<g font-size="8">
+<rect x="36" y="90" width="116" height="40" fill="#9FDBFF" fill-opacity="0.08" stroke="#9FDBFF" stroke-opacity="0.7"/>
+<text x="44" y="104">research</text><text x="44" y="116">question</text>
+<path d="M94 130V146" stroke="#EAF3FB" stroke-opacity="0.82" marker-end="url(#ar)"/>
+<circle cx="94" cy="176" r="24" fill="none" stroke="#9FDBFF" stroke-opacity="0.9"/>
+<text x="94" y="174" font-size="7.5" text-anchor="middle">PLANNER</text><text x="94" y="185" font-size="6.5" text-anchor="middle" fill="#A9C7E0">agent</text>
+<text x="36" y="222" font-size="6.5" fill="#A9C7E0">WebSearchPlan</text>
+<text x="36" y="234" font-size="6.5" fill="#A9C7E0">reason → query</text>
+<text x="36" y="246" font-size="6.5" fill="#A9C7E0">(reason first)</text>
+</g>
+<path d="M168 176H196" stroke="#EAF3FB" stroke-width="1.2" marker-end="url(#ar)"/>
+<!-- parallel search -->
+<text x="202" y="66" font-size="8" letter-spacing="1.5" fill="#A9C7E0">02 SEARCH × 5 · PARALLEL</text>
+<rect x="202" y="76" width="160" height="200" fill="none" stroke="#EAF3FB" stroke-opacity="0.82"/>
+<g font-size="7.5">
+<rect x="214" y="90" width="136" height="26" fill="#EAF3FB" fill-opacity="0.05" stroke="#EAF3FB" stroke-opacity="0.45"/><text x="222" y="107">search 1 → summary</text>
+<rect x="214" y="122" width="136" height="26" fill="#EAF3FB" fill-opacity="0.05" stroke="#EAF3FB" stroke-opacity="0.45"/><text x="222" y="139">search 2 → summary</text>
+<rect x="214" y="154" width="136" height="26" fill="#EAF3FB" fill-opacity="0.05" stroke="#EAF3FB" stroke-opacity="0.45"/><text x="222" y="171">search 3 → summary</text>
+<rect x="214" y="186" width="136" height="26" fill="#EAF3FB" fill-opacity="0.05" stroke="#EAF3FB" stroke-opacity="0.45"/><text x="222" y="203">search 4 → summary</text>
+<rect x="214" y="218" width="136" height="26" fill="#EAF3FB" fill-opacity="0.05" stroke="#EAF3FB" stroke-opacity="0.45"/><text x="222" y="235">search 5 → summary</text>
+<text x="214" y="264" font-size="6.5" fill="#A9C7E0">WebSearchTool · tool_choice=required</text>
+</g>
+<path d="M366 176H394" stroke="#EAF3FB" stroke-width="1.2" marker-end="url(#ar)"/>
+<!-- writer -->
+<text x="400" y="66" font-size="8" letter-spacing="1.5" fill="#A9C7E0">03 WRITE</text>
+<rect x="400" y="76" width="110" height="200" fill="none" stroke="#EAF3FB" stroke-opacity="0.82"/>
+<g font-size="7.5">
+<rect x="414" y="92" width="82" height="104" fill="#EAF3FB" fill-opacity="0.04" stroke="#EAF3FB" stroke-opacity="0.6"/>
+<path d="M422 108H486M422 120H480M422 132H488M422 144H470M422 156H484M422 168H476M422 180H460" stroke="#EAF3FB" stroke-opacity="0.45"/>
+<text x="414" y="214" fill="#9FDBFF">ReportData</text>
+<text x="414" y="228" font-size="6.5" fill="#A9C7E0">1,000+ words</text>
+<text x="414" y="240" font-size="6.5" fill="#A9C7E0">summary +</text>
+<text x="414" y="252" font-size="6.5" fill="#A9C7E0">follow-ups</text>
+</g>
+<path d="M514 176H536" stroke="#EAF3FB" stroke-width="1.2" marker-end="url(#ar)"/>
+<!-- deliver -->
+<text x="540" y="66" font-size="8" letter-spacing="1.5" fill="#A9C7E0">04 SEND</text>
+<rect x="540" y="76" width="76" height="200" fill="none" stroke="#EAF3FB" stroke-opacity="0.82"/>
+<g font-size="7">
+<rect x="550" y="100" width="56" height="38" fill="#9FDBFF" fill-opacity="0.12" stroke="#9FDBFF" stroke-opacity="0.8"/>
+<path d="M550 100L578 122L606 100" fill="none" stroke="#9FDBFF" stroke-opacity="0.8"/>
+<text x="550" y="156">HTML email</text>
+<text x="550" y="170" fill="#A9C7E0">or push</text>
+<text x="550" y="214" font-size="6.5" fill="#A9C7E0">status line</text>
+<text x="550" y="226" font-size="6.5" fill="#A9C7E0">per stage +</text>
+<text x="550" y="238" font-size="6.5" fill="#A9C7E0">trace link</text>
+</g>
+<!-- rule -->
+<text x="24" y="304" font-size="8" letter-spacing="1.5" fill="#A9C7E0">RULE · ORCHESTRATED IN CODE, NOT BY A MODEL · EVERY RUN TRACED</text>
+<path d="M24 324H616" stroke="#EAF3FB" stroke-opacity="0.38"/>
+<text x="24" y="342" font-size="8" letter-spacing="2" fill="#A9C7E0">OPENAI AGENTS SDK · ASYNCIO · GRADIO · HUGGING FACE</text>
+<text x="616" y="342" font-size="8" letter-spacing="2" text-anchor="end" fill="#A9C7E0">SCALE 1:1</text>
+</g>
+</svg>
